@@ -1,9 +1,11 @@
 # Letting Go
 
-[![Deploy](https://github.com/han090-cs/letting-go/actions/workflows/deploy.yml/badge.svg)](https://github.com/han090-cs/letting-go/actions/workflows/deploy.yml)
+[![Deploy](https://github.com/han090-cs/letting_go/actions/workflows/deploy.yml/badge.svg)](https://github.com/han090-cs/letting_go/actions/workflows/deploy.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 A private, ephemeral, offline-first web app for writing down what feels heavy and watching it burn, drift or blow away. **Nothing you write is saved, sent or tracked.**
+
+**Live:** https://letting-go-five.vercel.app
 
 🌐 English · မြန်မာ · 日本語 · 中文 · العربية · Español · Français · 한국어
 
